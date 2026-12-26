@@ -1,0 +1,75 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+
+# Build & compilation output
+.next/
+out/
+dist/
+build/
+backend/dist/
+backend/.test-dist/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# Environment variables & secrets (keep *.example templates trackable)
+.env
+.env.*
+.env*.local
+!.env.example
+!.env.local.example
+backend/.env
+backend/.env.*
+backend/.env*.local
+!backend/.env.example
+
+# Firebase & cloud service accounts / credentials
+*firebase-adminsdk*.json
+*service-account*.json
+*-service-account*.json
+serviceAccount*.json
+credentials.json
+*credentials*.json
+.firebase/
+
+# Private keys, certificates & keystores
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.csr
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+backend/logs/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Test coverage & artifacts
+coverage/
+.nyc_output/
+backend/coverage/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
